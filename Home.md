@@ -1,6 +1,6 @@
 # Flatmap stacks for marmoset brain image data
 
-You don't need to download the code to generate the flatmap stacks. This repository contains the code for generating the flatmap stack warping fields (See usage section below).
+You don't need to download the code to generate the flatmap stacks. This repository contains the code for generating the flatmap stack warping fields (See usage section below). You might only need to download the "flip_x.itk.aff.txt" file from this repository.
 
 ## What is a flatmap stack?
 A flatmap extents cortical flatmaps with cortical depth. We created two kinds of mappings, based on two different, publicly available cortical marmoset flatmaps from the Marmoset Brain Mapping project [2], and the Brain/MINDS Atlas [6] (See references below). Click on the image below to see a demonstration video on youtube. You can find further details in our preprint [1].
@@ -22,10 +22,11 @@ Your image data must be aligned to one of these five marmoset brain reference im
 
 The warping fields are made for the ANTs image registration toolkit (http://stnava.github.io/ANTs/). You need to install it. 
 
-Then you need to download the warping field(s). You will find links to our data repositories on this website https://bia.riken.jp/doku.php?id=tools:bmca in the "Data download" section. 
+Then you need to download the warping field(s). You can download them from here: https://neurodata.riken.jp/id/20230630-001 (BMCR_v02/BMCR_extern/...../Flatmap_stack_mapping/....) . You might find further links and info on this website https://bmcr.brainminds.jp/ . 
 
 
 * You need to download the flatmap stack warping fields from the "Flatmap_stack_mapping" folder.
+* You need to download the flip_x.itk.aff.txt file from this repository.
 * In case your images are NOT in the STPT template space, you need to download the warping field that maps from one of the other atlases to the STPT template space (archive folder: STPT_reference_image_space/##ATLAS##/trafo). 
 
 ### Howto warp an image from the STPT template space to a flatmap stack based on the Marmoset Brain Mapping Atlas flatmap
